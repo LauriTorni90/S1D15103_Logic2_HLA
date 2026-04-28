@@ -1,0 +1,14 @@
+{
+  "name": "S1D15103 3-wire 9-bit",
+  "apiVersion": "1.0.0",
+  "author": "OpenAI",
+  "version": "1.0.0",
+  "description": "Logic 2 High-Level Analyzer for Epson S1D15103 3-wire 9-bit serial interface. Decodes 9-bit words (A0 + D7..D0) into CMD/PARAM/DATA.",
+  "extensions": {
+    "Saleae.Analyzers.HighLevelAnalyzer": {
+      "type": "HighLevelAnalyzer",
+      "entryPoint": "HighLevelAnalyzer.py",
+      "name": "S1D15103 3-wire 9-bit"
+    }
+  }
+}
